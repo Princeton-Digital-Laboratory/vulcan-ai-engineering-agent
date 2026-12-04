@@ -1,0 +1,18 @@
+{
+  "name": "vulcan-ai-engineering-agent",
+  "version": "1.0.1",
+  "description": "Vulcan: AI Engineering Agent — designs, reviews, evolves and scaffolds agentic assistants. Produces an agent design record through elicitation, reviews a package against its record and against the architectural compliance criteria, carries changes through with a change log, and emits an installable package skeleton with no method in it. Anchored on the agentic assistant architecture (Lambert 2026). Practice, not form: practice references, templates and glossaries are supplied per deployment.",
+  "license": "MIT",
+  "keywords": [
+    "ai engineering",
+    "agent design",
+    "agentic assistant",
+    "design record",
+    "plugin architecture",
+    "skill library",
+    "compliance review",
+    "pattern propagation",
+    "scaffold",
+    "specification driven development"
+  ]
+}
