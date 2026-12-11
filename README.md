@@ -93,6 +93,18 @@ framework.
 Secondary, for the same reasons: an established guide to writing requirements for
 the quality criteria applied to a design record as a specification artifact.
 
+## Install
+
+Claude Code:
+
+```
+/plugin install vulcan-ai-engineering-agent --marketplace Princeton-Digital-Laboratory/vulcan-ai-engineering-agent
+```
+
+Claude (chat and Cowork), for a whole Team or Enterprise organisation: an Owner opens Organization settings > Plugins & skills, selects Add > Sync from GitHub, and enters `Princeton-Digital-Laboratory/vulcan-ai-engineering-agent`.
+
+Claude (Cowork), for yourself: on the Plugins page, select Add marketplace and enter `Princeton-Digital-Laboratory/vulcan-ai-engineering-agent`.
+
 ## Setting it up for a deployment
 
 Copy the files in `domain-contract/` into the deployment's project and fill them in.
