@@ -1,0 +1,18 @@
+{
+  "name": "vulcan-ai-engineering-agent",
+  "owner": {
+    "name": "Princeton Digital Laboratory"
+  },
+  "metadata": {
+    "description": "Marketplace for Vulcan, the AI engineering agent, part of the Princeton Digital Laboratory Agentic Assistant Program."
+  },
+  "plugins": [
+    {
+      "name": "vulcan-ai-engineering-agent",
+      "source": "./",
+      "description": "Vulcan: AI Engineering Agent — designs, reviews, evolves and scaffolds agentic assistants. Produces an agent design record through elicitation, reviews a package against its record and against the architectural compliance criteria, carries changes through with a change log, and emits an installable package skeleton with no method in it. Anchored on the agentic assistant architecture (Lambert 2026). Practice, not form: practice references, templates and glossaries are supplied per deployment.",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}
