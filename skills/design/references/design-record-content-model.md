@@ -2,8 +2,7 @@
 
 What a design record must contain for the agent to be specified. This is the
 content, not the rendering: the deployment's template decides whether it is a wiki
-page, a document or markdown in a repository, and that template is resolved from
-`domain_config.md`.
+page, a document or markdown in a repository, and that template is resolved from the organisation configuration.
 
 ## Conformance contract
 
@@ -111,7 +110,9 @@ reference documents, external storage, project files.
 |---|---|---|
 
 **Domain contract.** The file set through which a project supplies this agent's
-context. State which of the standard files apply and which additional ones this
+context. It always includes the organisation configuration page, one per agent in the
+organisation's store, found by its title and read first; `domain_config.md` holds
+project values and overrides only. State which of the standard files apply and which additional ones this
 agent declares. An additional file must not duplicate content the standard set
 already covers.
 

@@ -19,7 +19,8 @@ an approver and a place in a roster.
 | File | Required | Holds |
 |---|---|---|
 | `terminology_glossary.md` | Required — shared across all agents | Programme and domain terms |
-| `domain_config.md` | Required | External storage, practice reference addresses, template addresses, ledger addresses, approver |
+| `organisation_config.md` | Required, once per organisation | Template for the organisation configuration page in the store |
+| `domain_config.md` | Optional | Project values and overrides only |
 | `agent_roster.md` | Recommended | The agents in this deployment, their capability and their approver |
 | `open_decisions.md` | Running log | Questions awaiting an answer |
 
@@ -36,7 +37,7 @@ a skill prefix — that term goes into this file, not into the design record alo
 
 ## Vulcan's own
 
-**`domain_config.md`** — the external storage and what lives in it: the address
+**The organisation configuration page** (template: `organisation_config.md`), found in the store by its title and read first: the external storage and what lives in it: the address
 — and, where the deployment versions them, the declared version — of the architectural framework, the knowledge contract and
 the pattern propagation process; the address of the design record template and its
 generator; the addresses of the two improvement ledgers; the named approver for AI
@@ -59,9 +60,9 @@ open questions cannot be one shared set.
 
 The two improvement ledgers. They are Vulcan's own, at agent scope, they live in
 the external storage, and they accumulate across every AI tool he works on. Their
-addresses go in `domain_config.md`. See `ledgers/`.
+addresses go on the organisation configuration page. See `ledgers/`.
 
 Nor the three practice references. Those are documents in the external storage,
-authored and edited by people, addressed from `domain_config.md`. A practice
+authored and edited by people, addressed from the organisation configuration page. A practice
 reference copied into a project file is a practice reference that has stopped
 being shared.

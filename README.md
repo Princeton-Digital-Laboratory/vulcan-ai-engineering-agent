@@ -1,7 +1,7 @@
 # Vulcan — AI Engineering Agent
 
 **Plugin identifier:** `vulcan-ai-engineering-agent`
-**Version:** 1.0.1
+**Version:** 1.0.2
 **Licence:** MIT, distributed by Princeton Digital Laboratory
 
 Vulcan designs the agents. He produces an agent design record through elicitation,
@@ -76,7 +76,7 @@ capability boundaries, the storage addresses, the open decisions.
 Unlike the other agents in the programme, Vulcan's normative sources are the
 programme's own documents rather than an external standard — AI engineering has
 none to anchor on. Three documents govern him, all in your external storage, all
-addressed from `domain_config.md`:
+addressed from the organisation configuration page:
 
 | Reference | Governs |
 |---|---|
@@ -112,14 +112,16 @@ Copy the files in `domain-contract/` into the deployment's project and fill them
 | File | Required | Holds |
 |---|---|---|
 | `terminology_glossary.md` | Required — shared across all agents | Programme and domain terms |
-| `domain_config.md` | Required | External storage, practice reference addresses, template addresses, ledger addresses, approver |
+| `organisation_config.md` | Required, once per organisation | Template for the page "Vulcan · organisation configuration" in the store: external storage, practice reference addresses, template addresses, ledger addresses, approver, publishing targets |
+| `domain_config.md` | Optional | Any override for one project |
 | `agent_roster.md` | Recommended | The agents in this deployment, their capability, their approver |
 | `open_decisions.md` | Running log | Questions awaiting an answer |
 
 None has to exist before first use. Vulcan asks once for what is missing, offers
 to create the file from the answer, and never blocks.
 
-`domain_config.md` is the one that matters most: it names your external storage and
+The organisation configuration page is the one that matters most: one page in the
+store, found by its title. It names your external storage and
 carries the address of the three practice references, the design record template
 and the two improvement ledgers — and their version, where your deployment versions
 them. Without it Vulcan
@@ -136,7 +138,7 @@ packaged criteria alone.
 
 Two files are Vulcan's own rather than any deployment's. Copy both from `ledgers/`
 into your external storage, once, when you first deploy him, then point at them
-from `domain_config.md`.
+from the organisation configuration page.
 
 | Ledger | Written by | Read by | Holds |
 |---|---|---|---|
@@ -153,8 +155,8 @@ is an exception; the same deviation recurring across agents says the architectur
 needs changing rather than the agents being unusual — and in Vulcan's case that
 evidence is exactly what the pattern propagation process consumes.
 
-**Name an approver.** A subject-matter expert for AI engineering, recorded in
-`domain_config.md`. Without one the pending ledger accumulates unread and nothing
+**Name an approver.** A subject-matter expert for AI engineering, recorded on the
+organisation configuration page. Without one the pending ledger accumulates unread and nothing
 improves.
 
 ## Standards position

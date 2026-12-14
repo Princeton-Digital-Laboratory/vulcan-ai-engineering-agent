@@ -18,7 +18,8 @@ shapes.
       references/        reference documents consulted by this skill only
   domain-contract/
     README.md            what these files are and that they belong in the project
-    <the record's domain contract file set, as templates>
+    organisation_config.md   template for the agent's organisation configuration page
+    <the rest of the record's domain contract file set, as templates>
   ledgers/
     README.md            how an entry moves, and why these are not project files
     pending_deviation.md
@@ -47,7 +48,11 @@ two skills consult it, it moves up — copying it into both is drift waiting to
 happen.
 
 **`domain-contract/`** — one template per file in the record's domain contract set,
-plus a README. These are copied out into a project by whoever deploys the agent;
+plus a README. Every agent's set starts with `organisation_config.md`: the template for
+the one page in the organisation's store, titled "‹Agent› · organisation
+configuration", that the agent finds by its title and reads before anything else. It
+carries every organisation address, the two ledgers' included. `domain_config.md`
+holds project values and overrides only. These are copied out into a project by whoever deploys the agent;
 they are never read from here at run time.
 
 **`ledgers/`** — both improvement ledger templates plus a README. Copied into the

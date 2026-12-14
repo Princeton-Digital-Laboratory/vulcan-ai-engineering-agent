@@ -3,8 +3,8 @@
 These two files do not belong to any one agent Vulcan designs. They belong to
 **Vulcan**, and they accumulate across every AI tool he designs, reviews, evolves
 and scaffolds. They live in the deployment's external storage, not in a project
-folder and not in this package, and their addresses are declared in
-`domain_config.md`.
+folder and not in this package, and their addresses are declared on the
+organisation configuration page.
 
 Copy both into the external storage once, when the agent is first deployed.
 

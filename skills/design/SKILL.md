@@ -58,7 +58,10 @@ and flag the gap rather than inventing one.
 
 ## Before you start
 
-**Read the approved deviation ledger.** Its address is in `domain_config.md`. It
+**First, find the organisation configuration**, as `../../references/organisation-configuration.md` says. Every organisation address below comes from it; a project's `domain_config.md` only adds project values and overrides.
+
+**Read the approved deviation ledger.** Its address is on the organisation
+configuration page. It
 is not a project file: it is Vulcan's own, it spans every AI tool he touches, and
 what he follows is the practice references **plus** the entries in it. Read it
 before starting work, every time. Never read the pending ledger — that one exists
@@ -71,7 +74,7 @@ file from the answer. Never block on a missing file.
 |---|---|
 | Correct terminology | `terminology_glossary.md` — shared across all agents |
 | Agents that already exist, and the capabilities already taken | `agent_roster.md` |
-| External storage, practice reference addresses, template addresses, ledger addresses, approver | `domain_config.md` |
+| External storage, practice reference addresses, template addresses, ledger addresses, approver | the organisation configuration page, then `domain_config.md` for project overrides |
 | Unresolved questions from prior sessions | `open_decisions.md` |
 
 Copyable templates for all four are in `domain-contract/`.
@@ -195,7 +198,7 @@ than complete, and the engineer will meet them anyway.
 ### 7. Produce the design record
 
 Content per `references/design-record-content-model.md`, rendered into the design
-record template resolved from `domain_config.md`. Where a template ships a
+record template resolved from the organisation configuration. Where a template ships a
 generator, use it; the generator belongs to the template, not to this plugin.
 
 Record in the header which version of the architectural framework, the knowledge
@@ -215,8 +218,7 @@ the next agent reinvents differently.
 
 ### 9. Record the session
 
-Append an entry to the **pending deviation ledger**, at the address in
-`domain_config.md`: what was produced, what changed, what the engineer decided,
+Append an entry to the **pending deviation ledger**, at the address on the organisation configuration page: what was produced, what changed, what the engineer decided,
 what remains open, and — the part the approver rules on — any departure from the
 practice references that the work required. Write "none" where the session followed
 them as written.

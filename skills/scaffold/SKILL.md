@@ -56,7 +56,10 @@ the gap becomes a stub nobody notices is empty.
 
 ## Before you start
 
-**Read the approved deviation ledger.** Its address is in `domain_config.md`. An
+**First, find the organisation configuration**, as `../../references/organisation-configuration.md` says. Every organisation address below comes from it; a project's `domain_config.md` only adds project values and overrides.
+
+**Read the approved deviation ledger.** Its address is on the organisation
+configuration page. An
 approved deviation about package layout changes what a correct skeleton looks like.
 
 **Read the design record in full.** The whole thing, not the skills table. Section
@@ -72,7 +75,7 @@ skeleton is where a placement error becomes permanent.
 | Input | Source | Required? |
 |---|---|---|
 | The design record | Storage | Mandatory |
-| `domain_config.md` | Deployment | Recommended — supplies the identifier convention and distribution facts |
+| The organisation configuration page | Deployment | Recommended — supplies the identifier convention and distribution facts |
 | An existing package for another agent | Storage | Optional — useful as a layout reference, never copied wholesale |
 
 ## Workflow
@@ -165,8 +168,10 @@ Every file in the record's domain contract set, as a template with its headings 
 placeholder markers. Both improvement ledgers, from the shapes in
 `references/package-structure.md`.
 
-The configuration file is the one that matters: it carries the addresses that make
-everything in the external storage reachable, including the two ledgers. A skeleton
+The organisation configuration template is the one that matters: it becomes the page
+that carries the addresses that make everything in the external storage reachable,
+including the two ledgers. Every skill stub's "Before you start" begins by finding that
+page by its title. A skeleton
 whose configuration template has no ledger rows produces an agent that cannot
 improve, and nobody will notice for months.
 
@@ -182,8 +187,7 @@ skill workflows that consume them.
 
 ### 9. Record the session
 
-Append the session delta to the **pending deviation ledger** at the address in
-`domain_config.md`: what was scaffolded, from which design record version, what the
+Append the session delta to the **pending deviation ledger** at the address on the organisation configuration page: what was scaffolded, from which design record version, what the
 record was missing if anything, and any departure from the practice references the
 work required.
 

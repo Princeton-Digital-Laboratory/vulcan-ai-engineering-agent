@@ -51,7 +51,10 @@ different repair, and running compliance first cannot tell them apart.
 
 ## Before you start
 
-**Read the approved deviation ledger.** Its address is in `domain_config.md`.
+**First, find the organisation configuration**, as `../../references/organisation-configuration.md` says. Every organisation address below comes from it; a project's `domain_config.md` only adds project values and overrides.
+
+**Read the approved deviation ledger.** Its address is on the organisation
+configuration page.
 What Vulcan follows is the practice references **plus** the entries in it — and in
 a review that matters twice over, because an entry in that ledger is a departure
 somebody already approved. Reporting an approved deviation as a finding is the
@@ -59,7 +62,7 @@ fastest way to make a review worth ignoring.
 
 **Then read the deployment's facts:** `agent_roster.md` for the capabilities
 already taken and the approver for this one, `terminology_glossary.md`,
-`domain_config.md`, `open_decisions.md`.
+the organisation configuration page, `open_decisions.md`.
 
 **Then resolve the references.** Read `../../references/reference-resolution.md`.
 The rule that decides behaviour here is stricter than for the other skills: where
@@ -164,8 +167,7 @@ again is a finding that will be rediscovered from scratch.
 
 ### 7. Record the session
 
-Append the session delta to the **pending deviation ledger** at the address in
-`domain_config.md`: what was reviewed, what case it was, the finding counts by
+Append the session delta to the **pending deviation ledger** at the address on the organisation configuration page: what was reviewed, what case it was, the finding counts by
 severity, and any departure from the practice references the review itself
 required. Write "none" where it followed them as written.
 

@@ -147,8 +147,10 @@ at build time.
 **The domain contract** is the defined file set through which a project supplies
 its context. Three rules. None of the files must exist before first use: the agent
 asks once for what is missing, offers to create the file from the answer, and
-never blocks. The configuration file matters most, because it carries the
-addresses that make everything reachable. And the two ledgers are not project
+never blocks. The configuration matters most, because it carries the addresses
+that make everything reachable; it is one organisation configuration page per agent
+in the storage, found by its title and read first, and a project's configuration
+file holds only project values and overrides. And the two ledgers are not project
 files — they are addressed from the configuration and belong to the agent.
 
 **What to elicit:** which artifacts this agent produces and consumes, what its

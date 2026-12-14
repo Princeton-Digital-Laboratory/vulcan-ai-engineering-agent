@@ -6,7 +6,8 @@ external storage and are read when they are needed.
 
 ## Where the addresses come from
 
-`domain_config.md` names the external storage and then addresses each reference
+The organisation configuration page names the external storage (a local
+`domain_config.md` may override a value) and then addresses each reference
 using whatever address that storage uses natively: a page identifier for a wiki, a
 repository path for Git, a document URL for a document service. Do not parse or
 interpret the address; pass it to whatever reads the storage.

@@ -54,7 +54,10 @@ becomes obsolete the next time the pattern moves.
 
 ## Before you start
 
-**Read the approved deviation ledger.** Its address is in `domain_config.md`. What
+**First, find the organisation configuration**, as `../../references/organisation-configuration.md` says. Every organisation address below comes from it; a project's `domain_config.md` only adds project values and overrides.
+
+**Read the approved deviation ledger.** Its address is on the organisation
+configuration page. What
 Vulcan follows is the practice references **plus** the entries in it. An evolution
 that contradicts a deviation somebody already approved is one the approver will
 have to rule on twice.
@@ -65,7 +68,7 @@ section 4's decisions is the standard failure of this skill, and it is only visi
 to someone who read section 4.
 
 **Then read the deployment's facts:** `agent_roster.md`, `terminology_glossary.md`,
-`domain_config.md`, `open_decisions.md`.
+the organisation configuration page, `open_decisions.md`.
 
 **Then resolve the references.** Read `../../references/reference-resolution.md`.
 One rule is specific to this skill: where the change was triggered by a pattern
@@ -178,8 +181,7 @@ a record where they silently disappear is worse.
 
 ### 10. Record the session
 
-Append the session delta to the **pending deviation ledger** at the address in
-`domain_config.md`: what was produced, what changed, what was explicitly not
+Append the session delta to the **pending deviation ledger** at the address on the organisation configuration page: what was produced, what changed, what was explicitly not
 touched, what the engineer decided, and any departure from the practice references
 the work required.
 
